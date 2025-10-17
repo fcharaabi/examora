@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">Study plan calendar illustration</title>
+  <desc id="desc">Grid of tasks with highlighted cells.</desc>
+  <rect width="640" height="360" fill="#F3FBF6" rx="28" />
+  <g transform="translate(72,60)">
+    <rect width="496" height="240" rx="24" fill="#FFFFFF" stroke="#D6F0E0" stroke-width="2" />
+    <g fill="#9AD7B3">
+      <rect x="36" y="40" width="60" height="32" rx="10" />
+      <rect x="132" y="40" width="60" height="32" rx="10" />
+      <rect x="228" y="40" width="60" height="32" rx="10" />
+    </g>
+    <g fill="#2D6A4F">
+      <rect x="36" y="120" width="128" height="42" rx="12" />
+      <rect x="196" y="180" width="96" height="42" rx="12" />
+    </g>
+    <rect x="324" y="172" width="112" height="54" rx="14" fill="#74C69D" opacity="0.8" />
+  </g>
+</svg>

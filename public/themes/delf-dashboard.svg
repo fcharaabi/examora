@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">DELF dashboard widgets</title>
+  <desc id="desc">Cards with text bars and a radial chart.</desc>
+  <rect width="640" height="360" rx="28" fill="#EEF4FF" />
+  <rect x="48" y="64" width="256" height="112" rx="18" fill="#FFFFFF" stroke="#CFDAF5" stroke-width="2" />
+  <rect x="72" y="92" width="130" height="12" rx="6" fill="#1D3557" />
+  <rect x="72" y="120" width="90" height="10" rx="5" fill="#A8DADC" />
+  <rect x="324" y="48" width="268" height="224" rx="24" fill="#FFFFFF" stroke="#CFDAF5" stroke-width="2" />
+  <circle cx="458" cy="160" r="74" fill="#DDEAF9" />
+  <path d="M458 90 A70 70 0 0 1 520 186" fill="none" stroke="#1D3557" stroke-width="14" stroke-linecap="round" />
+  <rect x="48" y="204" width="256" height="108" rx="18" fill="#FFFFFF" stroke="#CFDAF5" stroke-width="2" />
+  <rect x="76" y="232" width="112" height="12" rx="6" fill="#457B9D" />
+  <rect x="76" y="258" width="160" height="10" rx="5" fill="#A8DADC" />
+</svg>

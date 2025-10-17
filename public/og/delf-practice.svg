@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">DELF practice preview</title>
+  <desc id="desc">Social image for DELF practice landing.</desc>
+  <rect width="1200" height="630" fill="#A8DADC" />
+  <rect x="60" y="60" width="1080" height="510" rx="30" fill="#1D3557" />
+  <text x="120" y="220" font-family="'Inter', Arial, sans-serif" font-size="66" fill="#FFFFFF" font-weight="700">DELF B2 Practice Test</text>
+  <text x="120" y="300" font-family="'Inter', Arial, sans-serif" font-size="36" fill="#CFDAF5">Timed dossier · Annotated feedback · Pronunciation coach</text>
+  <text x="120" y="380" font-family="'Inter', Arial, sans-serif" font-size="26" fill="#CFDAF5">examOra · Task-based language training</text>
+</svg>

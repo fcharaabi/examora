@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">IELTS dashboard widgets</title>
+  <desc id="desc">Cards and radar chart for IELTS metrics.</desc>
+  <rect width="640" height="360" rx="28" fill="#F3F5FF" />
+  <rect x="48" y="60" width="248" height="120" rx="18" fill="#FFFFFF" stroke="#D8DBF8" stroke-width="2" />
+  <rect x="72" y="92" width="132" height="12" rx="6" fill="#5E60CE" />
+  <rect x="72" y="120" width="92" height="10" rx="5" fill="#B5B7F5" />
+  <rect x="320" y="48" width="272" height="224" rx="24" fill="#FFFFFF" stroke="#D8DBF8" stroke-width="2" />
+  <polygon points="456,92 496,156 456,220 376,220 336,156 376,92" fill="#E6E7FF" />
+  <polygon points="456,116 480,156 456,196 392,196 368,156 392,116" fill="#5E60CE" opacity="0.5" />
+  <rect x="48" y="212" width="248" height="112" rx="18" fill="#FFFFFF" stroke="#D8DBF8" stroke-width="2" />
+  <rect x="76" y="242" width="122" height="12" rx="6" fill="#5E60CE" />
+  <rect x="76" y="270" width="160" height="10" rx="5" fill="#B5B7F5" />
+</svg>

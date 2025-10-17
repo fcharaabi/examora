@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">TCF scoring guide preview</title>
+  <desc id="desc">Social graph for scoring landing.</desc>
+  <rect width="1200" height="630" fill="#40916C" />
+  <rect x="60" y="60" width="1080" height="510" rx="36" fill="#1B4332" />
+  <text x="110" y="220" font-family="'Inter', Arial, sans-serif" font-size="68" fill="#B7DEC9" font-weight="700">CLB Bands · Transparent Rubrics</text>
+  <text x="110" y="300" font-family="'Inter', Arial, sans-serif" font-size="40" fill="#E0F2E9">Understand how examOra estimates map to TCF Canada scoring.</text>
+  <text x="110" y="380" font-family="'Inter', Arial, sans-serif" font-size="26" fill="#E0F2E9">examOra | Authentic simulations · Adaptive coaching</text>
+</svg>

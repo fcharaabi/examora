@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">Simulation interface mock</title>
+  <desc id="desc">Timer, question cards, and control buttons.</desc>
+  <rect width="640" height="360" fill="#F5FBF7" rx="28" />
+  <rect x="48" y="48" width="544" height="52" rx="14" fill="#FFFFFF" stroke="#D6F0E0" stroke-width="2" />
+  <rect x="72" y="66" width="220" height="16" rx="8" fill="#2D6A4F" />
+  <rect x="320" y="66" width="80" height="16" rx="8" fill="#74C69D" />
+  <rect x="48" y="120" width="280" height="180" rx="18" fill="#FFFFFF" stroke="#D6F0E0" stroke-width="2" />
+  <rect x="88" y="150" width="200" height="10" rx="5" fill="#9AD7B3" />
+  <rect x="88" y="176" width="180" height="10" rx="5" fill="#9AD7B3" />
+  <rect x="360" y="120" width="232" height="120" rx="18" fill="#FFFFFF" stroke="#D6F0E0" stroke-width="2" />
+  <circle cx="420" cy="180" r="42" fill="#E0F2E9" />
+  <path d="M420 138 L420 180 L452 180" fill="none" stroke="#2D6A4F" stroke-width="10" stroke-linecap="round" />
+  <rect x="360" y="256" width="232" height="44" rx="14" fill="#2D6A4F" />
+</svg>

@@ -1,0 +1,501 @@
+{
+  "common": {
+    "brand": "examOra",
+    "tagline": "Une préparation guidée par l'IA, fidèle à l'examen.",
+    "ctaGetStarted": "Commencer le diagnostic gratuit",
+    "settings": "Paramètres",
+    "languageSwitcher": "Choisir la langue",
+    "nav": {
+      "dashboard": "Tableau de bord",
+      "train": "S'entraîner",
+      "simulate": "Simulation",
+      "voice": "Coach vocal",
+      "login": "Se connecter",
+      "signup": "Créer un compte"
+    },
+    "language": {
+      "english": "Anglais",
+      "french": "Français"
+    },
+    "gdprBadge": "Respect du RGPD • Données hébergées dans l'UE",
+    "noPayment": "Aucun paiement requis pour commencer.",
+    "scoreDisclaimer": "Les scores sont des estimations alignées sur le barème officiel — non officiels.",
+    "readPrivacyPolicy": "Consulter la politique de confidentialité",
+    "alreadyHaveAccount": "Vous avez déjà un compte ?"
+  },
+  "marketing": {
+    "hero": {
+      "title": "Préparez-vous plus intelligemment avec examOra",
+      "description": "examOra est la plateforme intelligente de préparation qui développe une véritable maîtrise grâce à des diagnostics adaptatifs, des plans d'étude personnalisés, des simulations authentiques et un feedback transparent aligné sur les barèmes. Concentrez-vous sur ce qui fait progresser votre score avec des missions quotidiennes ciblées — TCF Canada, DELF B2, IELTS, GMAT Focus et plus encore.",
+      "ctaSecondary": "Parcourir les examens",
+      "createAccountPrompt": "Envie de créer un compte d'abord ?"
+    },
+    "session": {
+      "title": "Mission du jour",
+      "warmup": {
+        "label": "Échauffement · 2 min",
+        "description": "Rappel actif des connecteurs d'hier."
+      },
+      "miniTask": {
+        "label": "Mini-tâche · 12 min",
+        "description": "Répondre à un agent d'immigration au sujet de la preuve de fonds."
+      },
+      "feedback": {
+        "label": "Instantané de feedback",
+        "description": "Réalisation de la tâche : 7,5 · Ressources lexicales : 7,0 · À suivre : varier le registre."
+      }
+    }
+  },
+  "onboarding": {
+    "badge": "Parcours personnalisé",
+    "title": "Onboarding pas à pas",
+    "intro": "Avancez étape par étape pour ne prendre qu'une décision à la fois. Nous adaptons le diagnostic, le rythme d'étude et la confidentialité selon vos choix.",
+    "sidebar": {
+      "whyWeAsk": {
+        "title": "Pourquoi ces questions",
+        "items": [
+          "Le diagnostic s'ajuste à votre score cible.",
+          "Le rythme d'étude alimente des missions réalistes.",
+          "Les consentements garantissent des analyses conformes au RGPD."
+        ]
+      }
+    },
+    "progress": {
+      "title": "Parcours",
+      "description": "Suivez votre progression dans l'onboarding.",
+      "indicator": "Étape {current} sur {total}"
+    },
+    "steps": {
+      "exam": {
+        "title": "Choisissez votre examen",
+        "description": "Nous adaptons le diagnostic et les missions au format choisi."
+      },
+      "target": {
+        "title": "Fixez votre score cible",
+        "description": "Votre objectif détermine la difficulté des plans d'étude et l'accent du feedback."
+      },
+      "current": {
+        "title": "Indiquez votre niveau actuel",
+        "description": "Situez-vous pour calibrer le premier diagnostic."
+      },
+      "cadence": {
+        "title": "Planifiez votre rythme hebdomadaire",
+        "description": "Un engagement réaliste rend les missions durables."
+      },
+      "profile": {
+        "title": "Choisissez votre mode",
+        "description": "Créez un profil pour synchroniser vos progrès ou restez invité pour cette session."
+      },
+      "privacy": {
+        "title": "Vérifiez les préférences de confidentialité",
+        "description": "Nécessaire uniquement si vous créez un profil, pour personnaliser en toute confiance."
+      },
+      "diagnostic": {
+        "title": "Aperçu du diagnostic",
+        "description": "Revérifiez vos choix avant de générer le plan."
+      }
+    },
+    "exam": {
+      "category": {
+        "french": "Français",
+        "english": "Anglais",
+        "business": "Business",
+        "it": "IT"
+      }
+    },
+    "target": {
+      "label": "Score ou niveau visé",
+      "helper": "Nous ajusterons les entraînements pour répondre aux exigences de {exam}."
+    },
+    "weekly": {
+      "label": "Temps d'étude hebdomadaire",
+      "helper": "Nous équilibrons intensité et récupération pour maintenir votre progression.",
+      "options": {
+        "3": {
+          "label": "3 heures",
+          "helper": "Vérifications quotidiennes rapides"
+        },
+        "5": {
+          "label": "4–5 heures",
+          "helper": "Rythme d'étude équilibré"
+        },
+        "7": {
+          "label": "6+ heures",
+          "helper": "Progression accélérée"
+        }
+      }
+    },
+    "profile": {
+      "label": "Préférence de profil",
+      "helper": "Créez un profil pour synchroniser vos progrès ou restez invité pour cette session.",
+      "options": {
+        "guest": {
+          "title": "Continuer en invité",
+          "description": "Les progrès restent liés à ce navigateur. Vous pourrez créer un profil plus tard."
+        },
+        "account": {
+          "title": "Créer un profil",
+          "description": "Sauvegardez diagnostics, missions et feedback sur tous vos appareils."
+        }
+      }
+    },
+    "privacy": {
+      "helper": "Parce que vous créez un profil, précisez comment nous pouvons traiter vos données. Elles restent hébergées dans l'UE et vous pouvez modifier ces réglages depuis les paramètres.",
+      "analytics": {
+        "label": "Autoriser les analyses d'usage",
+        "description": "Nous aide à améliorer la progression pédagogique. Données anonymisées."
+      },
+      "modelTraining": {
+        "label": "Autoriser les données anonymisées pour l'amélioration IA",
+        "description": "Maintient des barèmes transparents tout en protégeant votre vie privée."
+      }
+    },
+    "diagnosticPreview": {
+      "title": "Votre plan de diagnostic",
+      "subtitle": "Nous utiliserons ces choix pour structurer tâches, rythme et feedback.",
+      "fields": {
+        "exam": "Examen",
+        "target": "Score cible",
+        "currentLevel": "Niveau actuel",
+        "weeklyFocus": "Rythme hebdomadaire",
+        "profileMode": "Mode de profil"
+      },
+      "guestNote": "Ce diagnostic sera lié à un profil invité pour cette session. Créez un compte plus tard depuis le tableau de bord pour conserver vos progrès sur la durée.",
+      "accountNote": "Après le diagnostic, nous vous guiderons pour finaliser votre profil et synchroniser votre plan partout.",
+      "analyticsStatus": "Analyses d'usage : {status}",
+      "modelStatus": "Affinage du modèle : {status}",
+      "statusOn": "activé",
+      "statusOff": "désactivé",
+      "profileGuest": "Session invité",
+      "profileAccount": "Profil (compte)"
+    },
+    "buttons": {
+      "back": "Retour",
+      "continue": "Continuer",
+      "submit": "Lancer le diagnostic",
+      "submitting": "Génération du diagnostic..."
+    },
+    "toast": {
+      "title": "Diagnostic prêt",
+      "guest": "Nous gardons ce diagnostic disponible pendant votre session pour explorer avant de créer un compte.",
+      "account": "Parfait ! Après le diagnostic nous vous inviterons à finaliser votre profil pour synchroniser vos progrès."
+    },
+    "upgrade": {
+      "title": "Créez votre profil",
+      "subtitle": "Retrouvez diagnostics, missions et insights personnalisés sur tous vos appareils.",
+      "benefits": [
+        "Synchronisez automatiquement plans adaptatifs, feedback et progression SRS.",
+        "Débloquez des tableaux de bord historiques pour visualiser vos progrès.",
+        "Recevez des bilans hebdomadaires et des missions ciblées selon vos objectifs."
+      ],
+      "cta": "Créer un compte"
+    },
+    "current": {
+      "label": "Niveau actuel",
+      "helper": "Cette indication nous aide à calibrer précisément votre premier diagnostic."
+    }
+  },
+  "diagnostic": {
+    "title": "Diagnostic adaptatif",
+    "guestInfo": "Vous êtes en mode invité. Terminez le diagnostic pour obtenir un plan lié à cette session ou créez un profil à tout moment pour synchroniser vos progrès.",
+    "promptHeading": "Consigne",
+    "choiceQuestion": "À quel point vous sentez-vous à l'aise avec cette tâche ?",
+    "textQuestionLabel": "Rédigez ou esquissez votre réponse",
+    "options": {
+      "confident": "À l'aise",
+      "needsReview": "À revoir",
+      "unsure": "Incertain"
+    },
+    "submitNext": "Compétence suivante",
+    "submitFinal": "Envoyer le diagnostic",
+    "submitting": "Évaluation...",
+    "toastTitle": "Diagnostic terminé",
+    "toastGuest": "Les résultats restent dans cette session. Créez un profil plus tard pour les synchroniser.",
+    "toastAccount": "Nous avons cartographié vos compétences par rapport à l'objectif.",
+    "results": {
+      "title": "Synthèse du diagnostic",
+      "ctaDashboard": "Voir le tableau de bord personnalisé",
+      "ctaTrain": "Commencer la mission du jour",
+      "ctaUpgrade": "Créer un profil pour sauvegarder",
+      "subtitle": "CECR / scores pondérés"
+    },
+    "errorTitle": "Un problème est survenu",
+    "errorDescription": "Impossible d'envoyer le diagnostic. Veuillez réessayer.",
+    "workflow": {
+      "title": "Parcours",
+      "description": "Suivez l'avancée de l'onboarding.",
+      "exam": {
+        "title": "Choisissez votre examen",
+        "selected": "Examen sélectionné : {exam}",
+        "missing": "Choisissez un examen pour personnaliser le parcours"
+      },
+      "target": {
+        "title": "Fixez votre objectif",
+        "value": "{target}",
+        "missing": "Indiquez le score que vous visez"
+      },
+      "current": {
+        "title": "Niveau actuel",
+        "value": "{level}",
+        "missing": "Indiquez votre niveau actuel"
+      },
+      "cadence": {
+        "title": "Rythme hebdomadaire",
+        "value": "{hours}",
+        "missing": "À définir lors de l'onboarding"
+      },
+      "profile": {
+        "guestTitle": "Session invité",
+        "guestDescription": "Progression liée à cette session",
+        "accountTitle": "Profil créé",
+        "accountDescription": "Progression synchronisée sur tous les appareils"
+      },
+      "privacy": {
+        "title": "Préférences de confidentialité",
+        "description": "Analyses et réglages modèles enregistrés"
+      },
+      "preview": {
+        "title": "Aperçu du diagnostic",
+        "description": "Sélections de préparation confirmées"
+      },
+      "run": {
+        "title": "Diagnostic en cours",
+        "active": "Sections en cours",
+        "done": "Diagnostic terminé"
+      },
+      "plan": {
+        "title": "Débloquer le plan adaptatif",
+        "pending": "Disponible après ce diagnostic",
+        "ready": "Rendez-vous sur votre tableau de bord pour les missions"
+      }
+    },
+    "fallbackPrompt": "Répondez selon votre expérience.",
+    "diagnosticPreview": {
+      "title": "Votre plan de diagnostic",
+      "subtitle": "Nous utiliserons ces choix pour structurer tâches, rythme et feedback.",
+      "fields": {
+        "exam": "Examen",
+        "target": "Score cible",
+        "currentLevel": "Niveau actuel",
+        "weeklyFocus": "Rythme hebdomadaire",
+        "profileMode": "Mode de profil"
+      },
+      "guestNote": "Ce diagnostic sera lié à un profil invité pour cette session. Créez un compte plus tard depuis le tableau de bord pour conserver vos progrès.",
+      "accountNote": "Après le diagnostic nous vous guiderons pour finaliser votre profil et synchroniser votre plan partout.",
+      "analyticsStatus": "Analyses d'usage : {status}",
+      "modelStatus": "Affinage du modèle : {status}",
+      "statusOn": "activé",
+      "statusOff": "désactivé",
+      "profileGuest": "Session invité",
+      "profileAccount": "Profil (compte)"
+    }
+  },
+  "dashboard": {
+    "header": {
+      "label": "Tableau de bord personnalisé",
+      "title": "Bon retour — parcours {exam}",
+      "target": "Score cible : {target} • Temps estimé pour atteindre l'objectif : {weeks} semaines"
+    },
+    "guestBanner": {
+      "title": "Vous explorez en mode invité.",
+      "body": "Créez un profil pour synchroniser diagnostics, missions et feedback sur tous vos appareils.",
+      "cta": "Créer un profil"
+    },
+    "readiness": {
+      "title": "Progression de la préparation",
+      "description": "Estimation de style examen sur l'ensemble des compétences (non officiel).",
+      "overall": "Préparation globale",
+      "momentumFallback": "Les données de dynamique apparaîtront après votre diagnostic."
+    },
+    "srs": {
+      "title": "File SRS",
+      "description": "Une pratique espacée qui s'ancre.",
+      "dueToday": "À réviser aujourd'hui",
+      "empty": "Aucune carte à revoir pour l'instant — taguez vos erreurs pour alimenter la file.",
+      "hasDue": "Terminez ces cartes pour consolider les notions clés.",
+      "upcoming": "À venir dans 24 h : {count}",
+      "cta": "Réviser les cartes SRS"
+    },
+    "skillRadar": {
+      "title": "Radar des compétences",
+      "subtitle": "Suivez la progression actuelle vs. cible"
+    },
+    "coachMessage": {
+      "title": "Message du coach",
+      "fallback": "Terminez des missions pour débloquer le récapitulatif personnalisé de votre coach.",
+      "loading": "Chargement de l'analyse personnalisée...",
+      "description": "Récapitulatif hebdomadaire généré automatiquement selon votre activité."
+    },
+    "missions": {
+      "title": "Plan de mission du jour",
+      "ctaStart": "Commencer la mission du jour",
+      "ctaSimulate": "Lancer une simulation",
+      "items": {
+        "warmup": {
+          "title": "Échauffement : rappel ciblé",
+          "duration": "2 min",
+          "description": "Révisez deux cartes SRS liées à vos dernières erreurs."
+        },
+        "microSkill": {
+          "title": "Micro-compétence",
+          "duration": "6 min",
+          "description": "Travaillez les connecteurs et transitions grâce à des consignes ciblées."
+        },
+        "miniTask": {
+          "title": "Mini-tâche",
+          "duration": "12 min",
+          "description": "Répondez à une consigne authentique avec un échantillon chronométré."
+        },
+        "reflection": {
+          "title": "Réflexion feedback",
+          "duration": "4 min",
+          "description": "Relisez le feedback, rédigez une auto-explication et taguez les erreurs pour le SRS."
+        }
+      },
+      "subtitle": "Restez sous 25 minutes pour ancrer vos habitudes."
+    },
+    "quickActions": {
+      "title": "Actions rapides",
+      "items": {
+        "simulate": {
+          "label": "Simulation d'examen",
+          "caption": "Sections chronométrées et authentiques"
+        },
+        "voice": {
+          "label": "Partenaire oral",
+          "caption": "Interlocuteur adaptatif avec feedback barémé"
+        },
+        "results": {
+          "label": "Revoir les tentatives",
+          "caption": "Consultez tâches passées, heatmaps et révisions"
+        }
+      }
+    },
+    "empty": {
+      "title": "Aucun examen configuré",
+      "description": "Ajoutez un examen depuis l'onboarding."
+    }
+  },
+  "results": {
+    "header": {
+      "label": "Résultats & maîtrise",
+      "title": "{exam} — suivi de maîtrise",
+      "subtitle": "Les scores sont des estimations alignées sur le barème officiel — non officiels.",
+      "guestNote": "Ces résultats restent dans ce navigateur. Créez un profil depuis l'onboarding pour les conserver à long terme."
+    },
+    "estimatedBand": {
+      "title": "Score estimé",
+      "description": "Basé sur vos derniers diagnostics et simulations.",
+      "momentumFallback": "Lancez une simulation pour afficher la dynamique de progression.",
+      "ctaSimulate": "Lancer une nouvelle simulation",
+      "ctaTrain": "Retravailler les points faibles",
+      "badge": "Cible {target}"
+    },
+    "skillBreakdown": {
+      "title": "Détail par compétence"
+    },
+    "attempts": {
+      "title": "Tentatives récentes",
+      "items": [
+        {
+          "id": "attempt-1",
+          "label": "Simulation 2 • 18 fév.",
+          "score": 6.8,
+          "delta": "+0,4",
+          "notes": "Meilleure précision d'inférence. Surveillez le timing sur la tâche d'écriture 2."
+        },
+        {
+          "id": "attempt-0",
+          "label": "Diagnostic • 10 fév.",
+          "score": 6.4,
+          "delta": "référence",
+          "notes": "Renforcez les connecteurs et la variété lexicale."
+        }
+      ]
+    },
+    "nextSteps": {
+      "title": "Prochaines étapes recommandées",
+      "fallback": "Réalisez un diagnostic ou une simulation pour obtenir des recommandations personnalisées."
+    }
+  },
+  "examsPage": {
+    "title": "Parcourir les examens",
+    "description": "Comparez les formats, lancez un entraînement guidé ou consultez les grilles de notation.",
+    "categories": {
+      "french": "Français",
+      "english": "Anglais",
+      "business": "Business",
+      "it": "IT"
+    },
+    "badges": {
+      "tcf-canada": "Immigration",
+      "delf-b2": "Diplôme",
+      "ielts-academic": "IELTS",
+      "gmat-focus": "GMAT"
+    },
+    "links": {
+      "viewLanding": "Voir la page",
+      "practice": "Test d'entraînement",
+      "scoring": "Grille de notation",
+      "guide": "Guide de préparation"
+    }
+  },
+  "exams": {
+    "tcf-canada": {
+      "shortDescription": "Maîtrisez les compétences de français exigées pour le TCF Canada grâce à des tâches guidées.",
+      "skills": {
+        "listening": "Compréhension orale",
+        "reading": "Compréhension écrite",
+        "writing": "Expression écrite",
+        "speaking": "Expression orale"
+      }
+    },
+    "delf-b2": {
+      "shortDescription": "Préparation DELF B2 fidèle à l'examen avec un feedback aligné sur les descriptifs officiels.",
+      "skills": {
+        "listening": "Compréhension orale",
+        "reading": "Compréhension écrite",
+        "writing": "Production écrite",
+        "speaking": "Production orale"
+      }
+    },
+    "ielts-academic": {
+      "shortDescription": "Boostez vos performances IELTS Academic avec des tâches adaptatives et des objectifs de bande clairs.",
+      "skills": {
+        "listening": "Listening",
+        "reading": "Reading",
+        "writing": "Writing",
+        "speaking": "Speaking"
+      }
+    },
+    "gmat-focus": {
+      "shortDescription": "Renforcez quantitatif, verbal et data insights pour le GMAT Focus avec des missions ciblées.",
+      "skills": {
+        "quantitative": "Raisonnement quantitatif",
+        "verbal": "Raisonnement verbal",
+        "integrated": "Data Insights"
+      }
+    }
+  },
+  "createAccountPage": {
+    "title": "Créez votre compte examOra",
+    "subtitle": "Débloquez une préparation personnalisée avec diagnostics sauvegardés, missions adaptatives et analyses coach accessibles partout.",
+    "features": [
+      {
+        "title": "Synchronisez diagnostics et feedback",
+        "description": "Retrouvez chaque diagnostic adaptatif, radar et analyse écrite à chaque connexion."
+      },
+      {
+        "title": "Planification de missions durable",
+        "description": "Des missions quotidiennes qui s’adaptent à vos objectifs, vos lacunes et votre disponibilité, sur tous vos appareils."
+      },
+      {
+        "title": "Bilans coach et analytics",
+        "description": "Des récapitulatifs hebdomadaires mettent en avant vos progrès, vos blocages et les entraînements recommandés."
+      }
+    ],
+    "cta": "Créer un compte",
+    "ctaSecondary": "Explorer sans s’inscrire",
+    "security": "Données hébergées dans l’UE • Conforme RGPD • Vous gardez la main sur les consentements analytics."
+  }
+}

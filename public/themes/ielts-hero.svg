@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-labelledby="title desc">
+  <title id="title">IELTS hero graphic</title>
+  <desc id="desc">Purple and teal gradient with charts.</desc>
+  <defs>
+    <linearGradient id="ieltsGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5E60CE" />
+      <stop offset="100%" stop-color="#80FFDB" />
+    </linearGradient>
+  </defs>
+  <rect width="720" height="420" fill="url(#ieltsGrad)" rx="40" />
+  <g transform="translate(84,108)">
+    <rect width="240" height="196" rx="20" fill="rgba(255,255,255,0.88)" />
+    <rect x="32" y="34" width="150" height="14" rx="7" fill="#5E60CE" />
+    <rect x="32" y="66" width="120" height="12" rx="6" fill="#B5B7F5" />
+    <rect x="32" y="96" width="180" height="12" rx="6" fill="#B5B7F5" />
+    <rect x="32" y="136" width="112" height="24" rx="12" fill="#5E60CE" />
+  </g>
+  <g transform="translate(360,120)">
+    <rect width="280" height="188" rx="28" fill="rgba(255,255,255,0.9)" />
+    <circle cx="90" cy="94" r="64" fill="#E6E7FF" />
+    <path d="M90 44 A60 60 0 0 1 142 130" fill="none" stroke="#5E60CE" stroke-width="14" stroke-linecap="round" />
+    <rect x="180" y="64" width="60" height="20" rx="10" fill="#5E60CE" />
+    <rect x="180" y="100" width="60" height="20" rx="10" fill="#80FFDB" />
+  </g>
+</svg>

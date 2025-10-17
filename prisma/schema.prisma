@@ -1,0 +1,206 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id            String        @id @default(cuid())
+  email         String        @unique
+  name          String?
+  passwordHash  String?
+  profiles      Profile?
+  memberships   Membership[]
+  attempts      Attempt[]
+  sessionLogs   SessionLog[]
+  skillScores   SkillScore[]
+  feedback      Feedback[]
+  srsCards      SRSCard[]
+  audioRecordings AudioRecording[]
+  createdAt     DateTime      @default(now())
+  updatedAt     DateTime      @updatedAt
+}
+
+model Profile {
+  id               String   @id @default(cuid())
+  user             User     @relation(fields: [userId], references: [id])
+  userId           String   @unique
+  locale           String   @default("en")
+  targetExam       String?
+  targetBand       String?
+  weeklyCommitment Int?
+  consentAnalytics Boolean  @default(false)
+  consentModelTraining Boolean @default(false)
+  createdAt        DateTime @default(now())
+  updatedAt        DateTime @updatedAt
+}
+
+model Organization {
+  id        String        @id @default(cuid())
+  name      String
+  slug      String        @unique
+  members   Membership[]
+  createdAt DateTime      @default(now())
+  updatedAt DateTime      @updatedAt
+}
+
+model Membership {
+  id             String        @id @default(cuid())
+  user           User          @relation(fields: [userId], references: [id])
+  userId         String
+  organization   Organization  @relation(fields: [organizationId], references: [id])
+  organizationId String
+  role           MembershipRole
+  createdAt      DateTime      @default(now())
+
+  @@unique([userId, organizationId], name: "userId_organizationId")
+}
+
+enum MembershipRole {
+  admin
+  teacher
+  student
+}
+
+model Exam {
+  id        String    @id @default(cuid())
+  slug      String    @unique
+  name      String
+  category  String
+  themeJson Json
+  skillsJson Json
+  enabled   Boolean  @default(true)
+  tracks    Track[]
+  items     Item[]
+  landingPages LandingPage[]
+  sessionLogs SessionLog[]
+  skillScores SkillScore[]
+  srsCards   SRSCard[]
+  audioRecordings AudioRecording[]
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model Track {
+  id        String   @id @default(cuid())
+  exam      Exam     @relation(fields: [examId], references: [id])
+  examId    String
+  level     String
+  description String
+  createdAt DateTime @default(now())
+
+  @@unique([examId, level], name: "examId_level")
+}
+
+model Item {
+  id        String   @id @default(cuid())
+  exam      Exam     @relation(fields: [examId], references: [id])
+  examId    String
+  type      String
+  level     String?
+  prompt    String
+  choices   Json?
+  answer    Json?
+  audioUrl  String?
+  metadata  Json?
+  attempts  Attempt[]
+  createdAt DateTime @default(now())
+
+  @@unique([examId, prompt])
+}
+
+model Attempt {
+  id        String   @id @default(cuid())
+  user      User     @relation(fields: [userId], references: [id])
+  userId    String
+  item      Item     @relation(fields: [itemId], references: [id])
+  itemId    String
+  response  Json
+  correctness Boolean?
+  score      Float?
+  metadata   Json?
+  createdAt  DateTime @default(now())
+  feedback   Feedback?
+}
+
+model SessionLog {
+  id        String   @id @default(cuid())
+  user      User     @relation(fields: [userId], references: [id])
+  userId    String
+  exam      Exam     @relation(fields: [examId], references: [id])
+  examId    String
+  mode      SessionMode
+  startedAt DateTime @default(now())
+  endedAt   DateTime?
+  statsJson Json?
+}
+
+enum SessionMode {
+  diagnostic
+  training
+  simulation
+}
+
+model SkillScore {
+  id        String   @id @default(cuid())
+  user      User     @relation(fields: [userId], references: [id])
+  userId    String
+  exam      Exam     @relation(fields: [examId], references: [id])
+  examId    String
+  skillsJson Json
+  updatedAt DateTime @updatedAt
+}
+
+model Feedback {
+  id        String   @id @default(cuid())
+  user      User     @relation(fields: [userId], references: [id])
+  userId    String
+  attempt   Attempt? @relation(fields: [attemptId], references: [id])
+  attemptId String?  @unique
+  rubricJson Json
+  suggestions Json
+  aiRewrite  String?
+  createdAt DateTime @default(now())
+}
+
+model SRSCard {
+  id            String   @id @default(cuid())
+  user          User     @relation(fields: [userId], references: [id])
+  userId        String
+  exam          Exam     @relation(fields: [examId], references: [id])
+  examId        String
+  conceptTag    String
+  nextReviewAt  DateTime
+  easiness      Float
+  interval      Int
+  repetitions   Int
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+}
+
+model AudioRecording {
+  id             String   @id @default(cuid())
+  user           User     @relation(fields: [userId], references: [id])
+  userId         String
+  exam           Exam     @relation(fields: [examId], references: [id])
+  examId         String
+  url            String
+  transcript     String?
+  wordsPerMinute Float?
+  pronScore      Float?
+  createdAt      DateTime @default(now())
+}
+
+model LandingPage {
+  id        String   @id @default(cuid())
+  exam      Exam     @relation(fields: [examId], references: [id])
+  examId    String
+  kind      String
+  slug      String @unique
+  seoJson   Json
+  contentJson Json
+  createdAt DateTime @default(now())
+}

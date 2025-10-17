@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-labelledby="title desc">
+  <title id="title">TCF Canada dashboard mockup</title>
+  <desc id="desc">Abstract gradient with cards symbolising the examOra interface.</desc>
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2D6A4F" />
+      <stop offset="100%" stop-color="#74C69D" />
+    </linearGradient>
+  </defs>
+  <rect width="720" height="420" fill="url(#grad)" rx="32" />
+  <g transform="translate(60,80)">
+    <rect width="260" height="160" rx="18" fill="rgba(255,255,255,0.85)" />
+    <rect x="24" y="28" width="80" height="12" rx="6" fill="#2D6A4F" />
+    <rect x="24" y="54" width="180" height="10" rx="5" fill="#9AD7B3" />
+    <rect x="24" y="78" width="140" height="10" rx="5" fill="#9AD7B3" />
+    <rect x="24" y="118" width="120" height="20" rx="10" fill="#2D6A4F" />
+  </g>
+  <g transform="translate(360,120)">
+    <rect width="280" height="180" rx="24" fill="rgba(255,255,255,0.82)" />
+    <circle cx="90" cy="90" r="68" fill="#E0F2E9" />
+    <path d="M90 30 A60 60 0 0 1 140 120" fill="none" stroke="#2D6A4F" stroke-width="18" stroke-linecap="round" />
+    <circle cx="90" cy="90" r="24" fill="#2D6A4F" />
+  </g>
+</svg>

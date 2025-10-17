@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" role="img" aria-labelledby="title desc">
+  <title id="title">DELF illustration</title>
+  <desc id="desc">Abstract shapes inspired by academic study.</desc>
+  <rect width="480" height="320" fill="#EEF4FF" rx="28" />
+  <circle cx="160" cy="160" r="90" fill="#CFDAF5" />
+  <circle cx="300" cy="160" r="90" fill="#A8DADC" opacity="0.6" />
+  <rect x="180" y="120" width="120" height="48" rx="12" fill="#FFFFFF" stroke="#1D3557" stroke-width="6" />
+  <rect x="120" y="200" width="180" height="48" rx="12" fill="#FFFFFF" stroke="#457B9D" stroke-width="6" />
+</svg>

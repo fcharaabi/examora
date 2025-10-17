@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">IELTS guide preview</title>
+  <desc id="desc">Social preview for IELTS guide.</desc>
+  <rect width="1200" height="630" fill="#B5B7F5" />
+  <rect x="60" y="60" width="1080" height="510" rx="32" fill="#2F3170" />
+  <text x="120" y="220" font-family="'Inter', Arial, sans-serif" font-size="66" fill="#FFFFFF" font-weight="700">IELTS Preparation Guide</text>
+  <text x="120" y="300" font-family="'Inter', Arial, sans-serif" font-size="36" fill="#C6C7FA">Diagnostic radar · Weekly missions · Reflection prompts</text>
+  <text x="120" y="380" font-family="'Inter', Arial, sans-serif" font-size="28" fill="#80FFDB">examOra · Evidence-based learning</text>
+</svg>

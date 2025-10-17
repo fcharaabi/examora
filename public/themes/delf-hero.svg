@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-labelledby="title desc">
+  <title id="title">DELF B2 hero graphic</title>
+  <desc id="desc">Blue gradient background with notebook illustration.</desc>
+  <defs>
+    <linearGradient id="delfGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1D3557" />
+      <stop offset="100%" stop-color="#A8DADC" />
+    </linearGradient>
+  </defs>
+  <rect width="720" height="420" fill="url(#delfGrad)" rx="36" />
+  <g transform="translate(80,90)">
+    <rect width="240" height="200" rx="20" fill="rgba(255,255,255,0.9)" />
+    <rect x="32" y="36" width="160" height="16" rx="8" fill="#1D3557" />
+    <rect x="32" y="68" width="120" height="12" rx="6" fill="#457B9D" />
+    <rect x="32" y="98" width="120" height="12" rx="6" fill="#457B9D" />
+    <rect x="32" y="150" width="112" height="24" rx="12" fill="#1D3557" />
+  </g>
+  <g transform="translate(360,120)">
+    <rect width="280" height="180" rx="28" fill="rgba(255,255,255,0.85)" />
+    <path d="M70 60 h140" stroke="#1D3557" stroke-width="10" stroke-linecap="round" />
+    <path d="M70 90 h120" stroke="#A8DADC" stroke-width="10" stroke-linecap="round" />
+    <path d="M70 120 h100" stroke="#457B9D" stroke-width="10" stroke-linecap="round" />
+    <rect x="190" y="48" width="36" height="36" rx="10" fill="#1D3557" />
+    <rect x="190" y="112" width="36" height="36" rx="10" fill="#A8DADC" />
+  </g>
+</svg>

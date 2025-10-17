@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">GMAT guide preview</title>
+  <desc id="desc">Social preview for GMAT study guide.</desc>
+  <rect width="1200" height="630" fill="#FF9F4A" />
+  <rect x="60" y="60" width="1080" height="510" rx="32" fill="#3F2C7A" />
+  <text x="120" y="220" font-family="'Inter', Arial, sans-serif" font-size="66" fill="#FFFFFF" font-weight="700">GMAT Focus Study Guide</text>
+  <text x="120" y="300" font-family="'Inter', Arial, sans-serif" font-size="36" fill="#FFC680">Quant refreshers · Argument drills · Data stories</text>
+  <text x="120" y="380" font-family="'Inter', Arial, sans-serif" font-size="28" fill="#CBB7FF">examOra · Purposeful practice journeys</text>
+</svg>

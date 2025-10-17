@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">GMAT core landing preview</title>
+  <desc id="desc">Brand card for GMAT landing.</desc>
+  <rect width="1200" height="630" fill="#FF6F00" />
+  <rect x="50" y="50" width="1100" height="530" rx="36" fill="#3F2C7A" />
+  <text x="110" y="220" font-family="'Inter', Arial, sans-serif" font-size="70" fill="#FFC680" font-weight="700">examOra · GMAT Focus Edition</text>
+  <text x="110" y="300" font-family="'Inter', Arial, sans-serif" font-size="38" fill="#FFFFFF">Adaptive quant · Data insights · Reflective analytics</text>
+  <text x="110" y="380" font-family="'Inter', Arial, sans-serif" font-size="28" fill="#FFC680">Scores are exam-style estimates — not official.</text>
+</svg>

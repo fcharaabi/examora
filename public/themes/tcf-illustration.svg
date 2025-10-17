@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" role="img" aria-labelledby="title desc">
+  <title id="title">French practice graphic</title>
+  <desc id="desc">Abstract leaves and cards.</desc>
+  <rect width="480" height="320" fill="#F2FFF7" rx="28" />
+  <ellipse cx="160" cy="160" rx="80" ry="120" fill="#E0F2E9" />
+  <ellipse cx="300" cy="160" rx="90" ry="110" fill="#9AD7B3" opacity="0.5" />
+  <rect x="140" y="100" width="120" height="60" rx="14" fill="#FFFFFF" stroke="#2D6A4F" stroke-width="6" />
+  <rect x="200" y="200" width="120" height="60" rx="14" fill="#FFFFFF" stroke="#74C69D" stroke-width="6" />
+</svg>

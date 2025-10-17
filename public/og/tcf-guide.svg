@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">TCF guide preview</title>
+  <desc id="desc">Social preview for preparation guide.</desc>
+  <rect width="1200" height="630" fill="#95D5B2" />
+  <rect x="50" y="50" width="1100" height="530" rx="34" fill="#2D6A4F" />
+  <text x="110" y="220" font-family="'Inter', Arial, sans-serif" font-size="68" fill="#FFFFFF" font-weight="700">TCF Canada Prep Guide</text>
+  <text x="110" y="300" font-family="'Inter', Arial, sans-serif" font-size="38" fill="#E0F2E9">6-week arc · Task-based drills · Socratic reflection</text>
+  <text x="110" y="380" font-family="'Inter', Arial, sans-serif" font-size="28" fill="#FFFFFF">examOra · Data hosted in the EU · GDPR-friendly</text>
+</svg>

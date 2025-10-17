@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">TCF Canada practice test preview</title>
+  <desc id="desc">Social image for TCF practice landing.</desc>
+  <rect width="1200" height="630" fill="#74C69D" />
+  <rect x="40" y="40" width="1120" height="550" rx="32" fill="#2D6A4F" />
+  <text x="80" y="210" font-family="'Inter', Arial, sans-serif" font-size="72" fill="#FFFFFF" font-weight="700">Free TCF Canada Practice Test</text>
+  <text x="80" y="300" font-family="'Inter', Arial, sans-serif" font-size="38" fill="#E0F2E9">Timed sections · Rubric feedback · Radar chart</text>
+  <text x="80" y="380" font-family="'Inter', Arial, sans-serif" font-size="28" fill="#E0F2E9">examOra.com · AI-guided prep</text>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" role="img" aria-labelledby="title desc">
+  <title id="title">GMAT illustration</title>
+  <desc id="desc">Abstract blocks with data visuals.</desc>
+  <rect width="480" height="320" fill="#FFF4E6" rx="28" />
+  <rect x="160" y="80" width="80" height="160" rx="18" fill="#FF6F00" opacity="0.8" />
+  <rect x="120" y="140" width="80" height="120" rx="18" fill="#FFC680" />
+  <rect x="240" y="120" width="120" height="140" rx="18" fill="#6C63FF" opacity="0.7" />
+  <circle cx="320" cy="160" r="40" fill="#6C63FF" opacity="0.5" />
+</svg>
